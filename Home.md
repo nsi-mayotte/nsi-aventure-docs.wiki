@@ -1,1 +1,1 @@
-Welcome to the nsi-aventure-docs wiki!
+Caribou to the nsi-aventure-docs wiki!
