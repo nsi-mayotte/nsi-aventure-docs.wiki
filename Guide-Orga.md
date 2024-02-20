@@ -12,11 +12,25 @@ Une **activité** : un contenu (introduction, documentation) et un ensemble de "
 
 Une **"question"** : une question (voir [qcm](#les-qcm)) ou un objectif de programmation en [Python](#activite-python) ou ["web"](#activite-web)
 
-## Contenu associé à une activité 
+## 📝 Contenu associé à une activité 
 
-Rédaction en md
+Le texte est en [Markdown](https://www.markdownguide.org/) et permet la mise en forme avec les styles de titres, **gras**, _italic_, liens, etc.
 
-Pièces-jointes possibles (image, js, html, ...)
+### Les images et pièces-jointes
+
+Pour ajouter une image, il est possible d'utiliser la syntaxe markdown classique `![alt text](url de l'image)` avec une URL absolue. Mais l'afficheur permet aussi d'utiliser le simple nom de l'image si celle-ci est ajoutée en pièce-jointe de l'activité, par exemple:
+
+`![](monSchema.png){.pull-right width="300px"}`
+
+utilisera l'image `monSchema.png` attaché à l'activité, alignée à droite de largeur 300px.
+
+#### Alignement
+
+3 alignements possibles : `.pull-left`, `.center`, `.pull-right`
+
+### Pièces-jointes 
+
+Possibles (image, js, html, ...)
 
 Astuce pour le js : il faut le mettre dans (ou l'appeler depuis) un html joint, puis intégré dans une iframe intégrée au md du contenu. 
 
