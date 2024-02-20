@@ -1,2 +1,2 @@
 * [Caribu](Home)
-* [Guide Orga](Guide-Orga)
+* [Pratique pour les trucs importants](Guide-Orga)
