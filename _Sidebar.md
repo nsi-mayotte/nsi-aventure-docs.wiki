@@ -1,1 +1,2 @@
-custom sidebar
+* [Caribu](Home)
+* [Guide Orga](Guide-Orga)
