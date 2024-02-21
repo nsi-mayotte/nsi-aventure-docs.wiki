@@ -2,7 +2,7 @@
 
 ---
 
-Ce guide orga s'adresse aux personnels de l'ac-mayotte souhaitant créer des activités intractives en ligne, pour le développement de la pensée informatique et le renforcement des automatismes en Python, mais aussi en "web" (HTML/JS/CSS).
+Ce « Guide Orga » s'adresse aux personnels de l'ac-mayotte souhaitant créer des activités intractives en ligne, pour le développement de la pensée informatique et le renforcement des automatismes en Python, mais aussi en "web" (HTML/JS/CSS).
 
 ---
 
@@ -36,7 +36,7 @@ Astuce pour le js : il faut le mettre dans (ou l'appeler depuis) un html joint, 
 
 ## Les QCM
 
-Attention, si la réponse est numérique, ne pas utiliser Mots-Clefs, mais Numérique...
+Attention, si la réponse est numérique, utiliser le type `Numérique`, et non `Mots-Clefs` qui acceptera les réponses numériques erronées.
 
 ## Activité Python
 
@@ -63,19 +63,16 @@ Supplément au tableau :
 2. De nombreuses possibilités puisque toutes les fonctions natives peuvent être utilisées, ainsi que les fonctions ou les méthodes programmées ou importées dans l'éditeur.
 3. Pas de guillemets non plus pour les chaînes d'aide
 
-
-
-
 Autres exemples : 
 
 |Test               |Description|Alteranative à |Remarque
 |--|--|--|--|
 |`'a' in globals();True` |Teste si la variable `a` est déclarée (ne pas oublier les guillemets)|`'x' in locals();True` |Les variables ne sont pas dans le programme qui exécute les tests donc `'x' in locals()` vaudra toujours `False`|
+|`tab;[1, 2, 3]`|Teste si `tab == [1, 2, 3]`|`tab;[1,2,3]`|Il faut écrire la constante telle que renvoyée par l'interpréteur en respectant les espaces|
 |`int(a)==int(b);True`   |Teste si `int(a) == int(b)`|`int(4);int(b)`|La valeur attendue ne peut pas utiliser de fonction, même si le résultat est une constante. Ainsi, `int(4);int(4)` ne fonctionnera pas.|
 |`isinstance(a, bool);True` |Teste si `a` est un booléen|`type(a);bool` ||
 |`message;Message super important` ou `message=='Message super important';True`|Teste si `message == 'Message super important'`|`message;'Message super important'`|Si la chaîne est dans la valeur attendue, elle ne doit pas contenir de guillemets|
-
-Ne fonctionnent pas : 
+ 
 
 |Test                   |Remarque   |
 |--|--|
