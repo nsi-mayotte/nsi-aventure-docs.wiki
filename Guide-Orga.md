@@ -1,10 +1,6 @@
 # Éditer des activités
 
----
-
-Ce « Guide Orga » s'adresse aux personnels de l'ac-mayotte souhaitant créer des activités interactives en ligne, pour le développement de la pensée informatique et le renforcement des automatismes en Python, mais aussi en "web" (HTML/JS/CSS).
-
----
+> Ce « Guide Orga » s'adresse aux personnels de l'ac-mayotte souhaitant créer des activités interactives en ligne, pour le développement de la pensée informatique et le renforcement des automatismes en Python, mais aussi en "web" (HTML/JS/CSS).
 
 Un **parcours** : un ensemble d'activités
 
