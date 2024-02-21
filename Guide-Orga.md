@@ -75,26 +75,26 @@ Questions et réponses prennent en charge le md.
 ### QCU (Question à choix unique)
 
 Un QCU : 
-* affiche une consigne
-* propose plusieurs choix de réponses
+* affiche une **consigne**
+* propose **plusieurs choix de réponses**
 * permet à l'élève d'en choisir un seul
 
 ### QCM (Question à choix multiples)
 
 Un QCM :
-* affiche une consigne
-* propose plusieurs choix de réponses
+* affiche une **consigne**
+* propose **plusieurs choix de réponses**
 * permet à l'élève d'en sélectionner plusieurs
 
 ### QROC (Question à réponse ouverte courte, à tendance psychorigide)
 
 Un QROC : 
-* affiche une consigne
+* affiche une **consigne**
 * permet à l'élève de saisir sa réponse dans un champ texte libre
 
-Il valide la question uniquement si la réponse donnée est **exactement** celle attendue.
+Il valide la question uniquement si la réponse donnée est *exactement* la **réponse attendue**.
 
-Par exemple, posons que la réponse attendue est `magnégné`.\
+Par exemple, si la réponse attendue est `magnégné`.\
 `magnégné ` ne sera pas une réponse valide (à cause de l'espace à la fin).\
 `magnégne` ne sera pas une réponse valide (à cause de l'accent absent sur le dernier `e`).\
 `Magnégné` sera validé (les minuscules majuscules sont traitées indifféremment).
@@ -114,10 +114,10 @@ TODO --> Utiliser `Mots-clefs` ?
 Ce type de question convient bien pour demander, par exemple, une définition vue en cours.
 
 Une question de type Mots-clefs : 
-* affiche une consigne
+* affiche une **consigne**
 * permet à l'élève de saisir sa réponse dans un champ texte libre
 
-La réponse donnée est validée si elle contient un certain nombre de mots-clefs, évalués avec un certain bienveillance.
+La réponse donnée est validée si elle contient un certain nombre de **mots-clefs**, évalués avec une certaine bienveillance.
 
 Par exemple, si on attend une réponse qui contient `quand même`, `42`, et `bien Mieux`, la réponse `41 est quant meme bin vieux` sera accepté.\
 Ainsi, fini les soucis d'ordre imposé, d'accents, de casse, et d'orthographe. 
@@ -126,11 +126,11 @@ Ainsi, fini les soucis d'ordre imposé, d'accents, de casse, et d'orthographe.
 
 ### Numérique
 
-Un question de type Mots-clefs : 
-* affiche une `consigne`
+Un question de type "Numérique" : 
+* affiche une **consigne**
 * permet à l'élève de saisir sa réponse dans un champ de type nombre
 
-À la `valeur attendue` est associée une valeur "`epsilon`" qui définie la précision attendue (précision par défaut $0.000001$).
+À la **valeur attendue** est associée une valeur "**epsilon**" qui définie la précision attendue (dont la valeur par défaut est $0.000001$).
 
 La réponse donnée est validée si sa valeur correspond à la valeur attendue ± epsilon.
 
