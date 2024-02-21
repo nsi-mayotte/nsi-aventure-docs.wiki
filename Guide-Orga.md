@@ -67,8 +67,8 @@ Exemple
 
 ## Les QCM
 
-*On regroupe sous cette section les types de questions dont les réponses attendues sont des choix parmi des réponses proposées ou bien du texte à saisir.\
-On traite à part les questions de type Python et Web qui demandent davantage d'explications.* 
+> On regroupe sous cette section les types de questions dont les réponses attendues sont des choix parmi des réponses proposées ou bien du texte à saisir.\
+On traite à part les questions de type Python et Web qui demandent davantage d'explications.
 
 Questions et réponses prennent en charge le md. 
 
