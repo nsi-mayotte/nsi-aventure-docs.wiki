@@ -1,4 +1,4 @@
-# Editer des activités
+# Éditer des activités
 
 ---
 
@@ -30,11 +30,38 @@ utilisera l'image `monSchema.png` attaché à l'activité, alignée à droite de
 
 ### Pièces-jointes 
 
-Possibles (image, js, html, ...)
+De nombreuses possibilités : image, vidéo/sons (webm/ogg, ...), html, js, css ...
 
-Astuce pour le js : il faut le mettre dans (ou l'appeler depuis) un html joint, puis intégré dans une iframe intégrée au md du contenu. 
+Le js est un moyen d'ajouter du contenu animé et/ou interactif au md.\
+L'astuce est la suivante : il faut mettre le js dans un html à mettre en pièce-jointe, puis intégré ce html dans une iframe intégrée au md du contenu. 
+
+Exemple : 
+```html
+<iframe src="https://filedn.nsix.fr/....html" class="center" style="height:330px;"></iframe>
+```
+
+### Vidéos intégrées au md
+
+Exemple pour une vidéo uploadée en pièce-jointe. 
+
+```html
+<video controls width="640">
+  <source src="https://filedn.nsix.fr/....webm" type="video/webm" />
+  <source src="https://filedn.nsix.fr/....ogg" type="video/ogg" />
+</video>
+```
+
+Exemple pour une source externe. 
+
+Le plus simple est d'utiliser le code fourni lorsqu'il est proposé lors d'une action de partage de la vidéo depuis le site source.
+
+```html
+<iframe src="..." width="640" height="360" style="margin: 10px;" allowfullscreen  title="l'occasion d'indiquer ici la source"></iframe>
+```
 
 ## Les QCM
+
+Questions et réponses prennent en charge le md. 
 
 Attention, si la réponse est numérique, utiliser le type `Numérique`, et non `Mots-Clefs` qui acceptera les réponses numériques erronées.
 
@@ -65,13 +92,14 @@ Supplément au tableau :
 
 Autres exemples : 
 
-|Test               |Description|Alteranative à |Remarque
+|Test               |Description|Alternative à |Remarque|
 |--|--|--|--|
-|`'a' in globals();True` |Teste si la variable `a` est déclarée (ne pas oublier les guillemets)|`'x' in locals();True` |Les variables ne sont pas dans le programme qui exécute les tests donc `'x' in locals()` vaudra toujours `False`|
-|`tab;[1, 2, 3]`|Teste si `tab == [1, 2, 3]`|`tab;[1,2,3]`|Il faut écrire la constante telle que renvoyée par l'interpréteur en respectant les espaces|
-|`int(a)==int(b);True`   |Teste si `int(a) == int(b)`|`int(4);int(b)`|La valeur attendue ne peut pas utiliser de fonction, même si le résultat est une constante. Ainsi, `int(4);int(4)` ne fonctionnera pas.|
-|`isinstance(a, bool);True` |Teste si `a` est un booléen|`type(a);bool` ||
 |`message;Message super important` ou `message=='Message super important';True`|Teste si `message == 'Message super important'`|`message;'Message super important'`|Si la chaîne est dans la valeur attendue, elle ne doit pas contenir de guillemets|
+|`int(a)==int(b);True`   |Teste si `int(a) == int(b)`|`int(4);int(b)`|La valeur attendue ne peut pas utiliser de fonction, même si le résultat est une constante. Ainsi, `int(4);int(4)` ne fonctionnera pas.|
+|`tab;[1, 2, 3]`|Teste si `tab == [1, 2, 3]`|`tab;[1,2,3]`|Il faut écrire la constante telle que renvoyée par l'interpréteur en respectant les espaces|
+|`'a' in globals();True` |Teste si la variable `a` est déclarée (ne pas oublier les guillemets)|`'x' in locals();True` |Les variables ne sont pas dans le programme qui exécute les tests donc `'x' in locals()` vaudra toujours `False`|
+|`isinstance(a, bool);True` |Teste si `a` est un booléen|`type(a);bool` ||
+|`(a, b, c);('ABC', 3, 'Z');hide`|C'est un test masqué de l'égalité des deux triplets|`a;ABC;hide` ET `b;3;hide` ET `c;Z;hide`|Une astuce du moindre effort qui méritait d'être partagée; Dans ce cas mettre les guillemets aux *str*, sans oublier les espaces| 
  
 
 |Test                   |Remarque   |
