@@ -2,7 +2,7 @@
 
 ---
 
-Ce « Guide Orga » s'adresse aux personnels de l'ac-mayotte souhaitant créer des activités intractives en ligne, pour le développement de la pensée informatique et le renforcement des automatismes en Python, mais aussi en "web" (HTML/JS/CSS).
+Ce « Guide Orga » s'adresse aux personnels de l'ac-mayotte souhaitant créer des activités interactives en ligne, pour le développement de la pensée informatique et le renforcement des automatismes en Python, mais aussi en "web" (HTML/JS/CSS).
 
 ---
 
@@ -32,6 +32,10 @@ utilisera l'image `monSchema.png` attaché à l'activité, alignée à droite de
 
 De nombreuses possibilités : image, vidéo/sons (webm/ogg, ...), html, js, css ...
 
+### Ajouter du contenu animé et/ou interactif
+
+#### Avec une iframe intégrant un HTML+JS joint
+
 Le js est un moyen d'ajouter du contenu animé et/ou interactif au md.\
 L'astuce est la suivante : il faut mettre le js dans un html à mettre en pièce-jointe, puis intégré ce html dans une iframe intégrée au md du contenu. 
 
@@ -39,10 +43,11 @@ Exemple :
 ```html
 <iframe src="https://filedn.nsix.fr/....html" class="center" style="height:330px;"></iframe>
 ```
+### Ajouter une vidéo
 
-### Vidéos intégrées au md
+#### Pour une vidéo uploadée en pièce-jointe
 
-Exemple pour une vidéo uploadée en pièce-jointe. 
+Exemple
 
 ```html
 <video controls width="640">
@@ -50,10 +55,11 @@ Exemple pour une vidéo uploadée en pièce-jointe.
   <source src="https://filedn.nsix.fr/....ogg" type="video/ogg" />
 </video>
 ```
+#### Pour une source externe
 
-Exemple pour une source externe. 
+Le plus simple est d'utiliser le code fourni, lorsqu'il est proposé lors d'une action de partage de la vidéo depuis le site source.
 
-Le plus simple est d'utiliser le code fourni lorsqu'il est proposé lors d'une action de partage de la vidéo depuis le site source.
+Exemple
 
 ```html
 <iframe src="..." width="640" height="360" style="margin: 10px;" allowfullscreen  title="l'occasion d'indiquer ici la source"></iframe>
