@@ -136,7 +136,9 @@ La réponse donnée est validée si sa valeur correspond à la valeur attendue �
 
 Par exemple, si la réponse attendue est `1,2` :\
 `1.2 `, `1,2`, `1.20`, `1.20` ou encore `1.200001` seront validés\
-mais `1.2 km/h` ou `1.3` ne seront pas validés.\
+mais `1.2 km/h` ou `1.3` ne seront pas validés.
+
+Ce type de question convient parfaitement à toute énigme demandant des calculs.
 
 ## Activité Python
 
