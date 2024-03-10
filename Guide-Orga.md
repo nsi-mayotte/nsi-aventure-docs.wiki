@@ -6,7 +6,7 @@ Un **parcours** : un ensemble d'activités
 
 Une **activité** : un contenu (introduction, documentation) et un ensemble de "questions"
 
-Une **"question"** : une question (voir [qcm](#les-qcm)) ou un objectif de programmation en [Python](#activite-python) ou ["web"](#activite-web)
+Une **"question"** : une question (voir [qcm](#les-qcm)) ou un objectif de programmation en [Python](#activité-python) ou ["web"](#activité-web)
 
 ## 📝 Contenu associé à une activité 
 
