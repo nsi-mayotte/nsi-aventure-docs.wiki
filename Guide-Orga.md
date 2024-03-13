@@ -12,6 +12,19 @@ Une **"question"** : une question (voir [qcm](#les-qcm)) ou un objectif de progr
 
 Le texte est en [Markdown](https://www.markdownguide.org/) et permet la mise en forme avec les styles de titres, **gras**, _italic_, liens, etc.
 
+### Notations mathématiques en KaTeX 
+
+Sur plusieurs lignes (Exemple) : 
+```
+$25 = 2 × 12 + 1\\\\
+= 2 × (2 × 6 + 0) + 1\\\\
+= 2 × (2 × (2 × 3 + 0) + 0) + 1\\\\
+= 2 × (2 × (2 × (2 × 1 + 1) + 0) + 0) + 1\\\\
+= 2 × (2 × (2 × (2 × (2 × 0 + 1) + 1) + 0) + 0) + 1\\\\
+= 1 × 24 + 1 × 23 + 0 × 22 + 0 × 21 + 1 × 20\\\\
+= 110012$
+```
+
 ### Les images et pièces-jointes
 
 Pour ajouter une image, il est possible d'utiliser la syntaxe markdown classique `![alt text](url de l'image)` avec une URL absolue. Mais l'afficheur permet aussi d'utiliser le simple nom de l'image si celle-ci est ajoutée en pièce-jointe de l'activité, par exemple:
