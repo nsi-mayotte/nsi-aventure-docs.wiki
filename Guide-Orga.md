@@ -157,6 +157,11 @@ Syntaxe :
 
 `expression;valeur attendue;aide`
 
+La valeur d'expression peut prendre plusieurs valeurs spéciales :
+
+ * USER_OUTPUT dans ce cas la valeur correspond à la sortie standard du programme (`print`)
+ * MAX_LINES le nombre maximum de lignes du programme
+
 Exemples de base : 
 
 |Test|Description|
