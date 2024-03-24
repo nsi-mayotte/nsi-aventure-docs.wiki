@@ -1,1 +1,1 @@
-*ci gît le pied de la page*
+La syntaxe avec Markdown.
