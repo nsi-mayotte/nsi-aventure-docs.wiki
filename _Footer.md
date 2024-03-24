@@ -1,1 +1,1 @@
-La syntaxe avec Markdown.
+Référence pour l'édition des parcours et activités.
