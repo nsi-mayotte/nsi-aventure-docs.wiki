@@ -8,71 +8,9 @@ Une **activité** : un contenu (introduction, documentation) et un ensemble de "
 
 Une **"question"** : une question (voir [qcm](#les-qcm)) ou un objectif de programmation en [Python](#activité-python) ou ["web"](#activité-web)
 
-## 📝 Contenu associé à une activité 
+## 📝 Édition du contenu associé à une activité 
 
-Le texte est en [Markdown](https://www.markdownguide.org/) et permet la mise en forme avec les styles de titres, **gras**, _italic_, liens, etc.
-
-### Notations mathématiques en KaTeX 
-
-Sur plusieurs lignes (Exemple) : 
-```
-$25 = 2 × 12 + 1\\\\
-= 2 × (2 × 6 + 0) + 1\\\\
-= 2 × (2 × (2 × 3 + 0) + 0) + 1\\\\
-= 2 × (2 × (2 × (2 × 1 + 1) + 0) + 0) + 1\\\\
-= 2 × (2 × (2 × (2 × (2 × 0 + 1) + 1) + 0) + 0) + 1\\\\
-= 1 × 24 + 1 × 23 + 0 × 22 + 0 × 21 + 1 × 20\\\\
-= 110012$
-```
-
-### Les images et pièces-jointes
-
-Pour ajouter une image, il est possible d'utiliser la syntaxe markdown classique `![alt text](url de l'image)` avec une URL absolue. Mais l'afficheur permet aussi d'utiliser le simple nom de l'image si celle-ci est ajoutée en pièce-jointe de l'activité, par exemple:
-
-`![](monSchema.png){.pull-right width="300px"}`
-
-utilisera l'image `monSchema.png` attaché à l'activité, alignée à droite de largeur 300px.
-
-#### Alignement
-
-3 alignements possibles : `.pull-left`, `.center`, `.pull-right`
-
-### Pièces-jointes 
-
-De nombreuses possibilités : image, vidéo/sons (webm/ogg, ...), html, js, css ...
-
-### Ajouter du contenu animé et/ou interactif
-
-#### Avec une iframe intégrant un HTML+JS joint
-
-Le js est un moyen d'ajouter du contenu animé et/ou interactif au md.\
-L'astuce est la suivante : il faut mettre le js dans un html à mettre en pièce-jointe, puis intégré ce html dans une iframe intégrée au md du contenu. 
-
-Exemple : 
-```html
-<iframe src="https://filedn.nsix.fr/....html" class="center" style="height:330px;"></iframe>
-```
-### Ajouter une vidéo
-
-#### Pour une vidéo uploadée en pièce-jointe
-
-Exemple
-
-```html
-<video controls width="640">
-  <source src="https://filedn.nsix.fr/....webm" type="video/webm" />
-  <source src="https://filedn.nsix.fr/....ogg" type="video/ogg" />
-</video>
-```
-#### Pour une source externe
-
-Le plus simple est d'utiliser le code fourni, lorsqu'il est proposé lors d'une action de partage de la vidéo depuis le site source.
-
-Exemple
-
-```html
-<iframe src="..." width="640" height="360" style="margin: 10px;" allowfullscreen  title="l'occasion d'indiquer ici la source"></iframe>
-```
+Le texte est en [Markdown](https://www.markdownguide.org/) voir [Format Markdown](Format-Markdown) pour plus de détails.
 
 ## Les QCM
 
