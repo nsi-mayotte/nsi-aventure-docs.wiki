@@ -19,6 +19,8 @@ On traite à part les questions de type Python et Web qui demandent davantage d'
 
 Questions et réponses prennent en charge le md. 
 
+Pour les sauts de lignes dans les propositions de réponses : <br/>
+
 ### QCU (Question à choix unique)
 
 Un QCU : 
