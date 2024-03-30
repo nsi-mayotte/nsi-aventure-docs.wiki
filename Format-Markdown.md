@@ -62,7 +62,7 @@ Le plus simple est d'utiliser le code fourni, lorsqu'il est proposé lors d'une 
 Exemple
 
 ```html
-<iframe src="..." width="640" height="360" style="margin: 10px;" allowfullscreen  title="l'occasion d'indiquer ici la source"></iframe>
+<iframe src="https://chemin/vers/lefichier.ext" width="640" height="360" style="margin: auto;" allowfullscreen  title="la source initiale"></iframe>
 ```
 
 ## Technique
