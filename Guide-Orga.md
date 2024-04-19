@@ -8,6 +8,14 @@ Une **activité** : un contenu (introduction, documentation) et un ensemble de "
 
 Une **"question"** : une question (voir [qcm](#les-qcm)) ou un objectif de programmation en [Python](#activité-python) ou ["web"](#activité-web)
 
+## 🔖 Types d'activités
+
+Il existe trois types d'activité : `formative`, `contre la montre` et `sommative` qui correpondent chacun à un fonctionnement légèrement différent : 
+
+ * `formative` : permet de définir une activité qui n'a pas pour objectif d'être une évaluation. Les questions sont dans l'ordre défini et les élèves doivent obligatoirement valider les bonnes réponses pour avancer dans ces questions. Il n'est pas possible de passer à la question suivante sans la bonne réponse. Le temps pour y répondre est mesuré mais il n'y a pas de durée maximale ; 
+ * `contre la montre` : activité évaluée où les questions sont dans l'ordre défini et les élèves doivent obligatoirement valider les bonnes réponses pour avancer. Comme pour le type `formative`, il n'est pas possible de passer à la question suivante sans la bonne réponse. Il n'est pas non plus possible de revenir en arrière. Cette fois le temps est limité, le décompte est lancé lorsque la première question apparaît ;
+ * `sommative` : ce type permet de crée une évaluation. Les réponses données ne sont pas validées directement et les élèves ne savent pas si leur réponse est bonne ou non. Il est possible de passer les questions et de revenir en arrière. Le temps est limité et le le décompte est lancé lorsque la première question apparaît. Une fois l'évaluation terminé, il est possible d'exporter en PDF les résultats.
+
 ## 📝 Édition du contenu associé à une activité 
 
 Le texte est en [Markdown](https://www.markdownguide.org/) voir [Format Markdown](Format-Markdown) pour plus de détails.
